@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="380" viewBox="0 0 1200 380">
+  <clipPath id="frame"><rect width="1200" height="380" rx="18"/></clipPath>
+  <g clip-path="url(#frame)">
+  
+  <defs>
+    <linearGradient id="hsky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#140F4A"/><stop offset=".35" stop-color="#4A1670"/>
+      <stop offset=".65" stop-color="#C2185B"/><stop offset=".85" stop-color="#FF3C78"/>
+      <stop offset="1" stop-color="#FF8A3D"/>
+    </linearGradient>
+    <linearGradient id="hsea" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#3A1060"/><stop offset="1" stop-color="#0B0620"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="290" fill="url(#hsky)"/>
+  <rect y="290" width="1200" height="90" fill="url(#hsea)"/>
+  
+  <defs>
+    <linearGradient id="hsun" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFE29A"/><stop offset=".45" stop-color="#FFB054"/>
+      <stop offset="1" stop-color="#FF3C78"/>
+    </linearGradient>
+    <mask id="hsunmask"><rect x="0" y="0" width="2000" height="290" fill="white"/><rect x="745" y="239" width="250" height="4.6" fill="black"/><rect x="745" y="253" width="250" height="6.2" fill="black"/><rect x="745" y="267" width="250" height="7.8" fill="black"/><rect x="745" y="281" width="250" height="9.4" fill="black"/><rect x="745" y="295" width="250" height="11.0" fill="black"/><rect x="745" y="309" width="250" height="12.6" fill="black"/><rect x="745" y="323" width="250" height="14.2" fill="black"/><rect x="745" y="337" width="250" height="15.8" fill="black"/><rect x="745" y="351" width="250" height="17.4" fill="black"/><rect x="745" y="365" width="250" height="19.0" fill="black"/><rect x="745" y="379" width="250" height="20.6" fill="black"/></mask>
+    <radialGradient id="hglow"><stop offset="0" stop-color="#FF8A3D" stop-opacity=".55"/>
+      <stop offset="1" stop-color="#FF3C78" stop-opacity="0"/></radialGradient>
+  </defs>
+  <circle cx="870" cy="225" r="237.5" fill="url(#hglow)">
+    <animate attributeName="r" values="225.0;256.25;225.0" dur="6s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="870" cy="225" r="125" fill="url(#hsun)" mask="url(#hsunmask)"/>
+  <rect x="640" y="220" width="32" height="70" fill="#0B0620" opacity=".85"/><rect x="672" y="224" width="29" height="66" fill="#0B0620" opacity=".85"/><rect x="703" y="272" width="15" height="18" fill="#0B0620" opacity=".85"/><rect x="719" y="242" width="32" height="48" fill="#0B0620" opacity=".85"/><rect x="757" y="252" width="25" height="38" fill="#0B0620" opacity=".85"/><rect x="788" y="255" width="14" height="35" fill="#0B0620" opacity=".85"/><rect x="805" y="226" width="20" height="64" fill="#0B0620" opacity=".85"/><rect x="831" y="238" width="27" height="52" fill="#0B0620" opacity=".85"/><rect x="862" y="260" width="17" height="30" fill="#0B0620" opacity=".85"/><rect x="883" y="228" width="31" height="62" fill="#0B0620" opacity=".85"/><rect x="920" y="230" width="22" height="60" fill="#0B0620" opacity=".85"/><rect x="948" y="229" width="33" height="61" fill="#0B0620" opacity=".85"/><rect x="981" y="251" width="27" height="39" fill="#0B0620" opacity=".85"/><rect x="1008" y="221" width="25" height="69" fill="#0B0620" opacity=".85"/><rect x="1036" y="244" width="22" height="46" fill="#0B0620" opacity=".85"/>
+  <rect x="760.0" y="298.0" width="220" height="3" rx="1.5" fill="#FF8A3D" opacity="0.70"/><rect x="771.0" y="309.4" width="198" height="3" rx="1.5" fill="#FF8A3D" opacity="0.62"/><rect x="782.0" y="320.9" width="176" height="3" rx="1.5" fill="#FF8A3D" opacity="0.54"/><rect x="793.0" y="332.3" width="154" height="3" rx="1.5" fill="#FF8A3D" opacity="0.46"/><rect x="804.0" y="343.7" width="132" height="3" rx="1.5" fill="#FF8A3D" opacity="0.38"/><rect x="815.0" y="355.1" width="110" height="3" rx="1.5" fill="#FF8A3D" opacity="0.30"/><rect x="826.0" y="366.6" width="88" height="3" rx="1.5" fill="#FF8A3D" opacity="0.22"/>
+  <path d="M1080.55,330 Q1075.385,203.5 1045.8,100 L1054.2,100 Q1088.615,203.5 1099.45,330 Z" fill="#0B0620"/><path d="M1050.0,100.0 Q983.8,50.3 925.9,120.1 Q981.0,66.3 1050.0,100.0 Z" fill="#0B0620"/><path d="M1050.0,100.0 Q992.8,19.6 933.9,76.4 Q983.5,32.8 1050.0,100.0 Z" fill="#0B0620"/><path d="M1050.0,100.0 Q1034.8,13.9 1003.4,36.8 Q1020.2,20.7 1050.0,100.0 Z" fill="#0B0620"/><path d="M1050.0,100.0 Q1070.4,24.6 1066.4,27.9 Q1054.5,21.8 1050.0,100.0 Z" fill="#0B0620"/><path d="M1050.0,100.0 Q1099.7,32.5 1124.2,53.5 Q1087.3,22.1 1050.0,100.0 Z" fill="#0B0620"/><path d="M1050.0,100.0 Q1125.5,51.3 1178.5,97.8 Q1118.7,36.6 1050.0,100.0 Z" fill="#0B0620"/><path d="M1050.0,100.0 Q1119.3,85.3 1176.0,147.2 Q1119.3,69.1 1050.0,100.0 Z" fill="#0B0620"/><path d="M1050.0,100.0 Q994.5,81.7 956.3,181.4 Q1000.0,96.9 1050.0,100.0 Z" fill="#0B0620"/><path d="M1050.0,100.0 Q1094.8,107.4 1140.4,189.4 Q1101.7,92.7 1050.0,100.0 Z" fill="#0B0620"/><circle cx="1050" cy="106.3" r="6.300000000000001" fill="#0B0620"/>
+  <path d="M1142.8,330 Q1149.96,236.5 1171.8,160 L1178.2,160 Q1160.04,236.5 1157.2,330 Z" fill="#0B0620"/><path d="M1175.0,160.0 Q1124.5,122.2 1080.5,175.3 Q1122.4,134.3 1175.0,160.0 Z" fill="#0B0620"/><path d="M1175.0,160.0 Q1131.4,98.7 1086.5,142.1 Q1124.3,108.8 1175.0,160.0 Z" fill="#0B0620"/><path d="M1175.0,160.0 Q1163.5,94.4 1139.5,111.9 Q1152.3,99.6 1175.0,160.0 Z" fill="#0B0620"/><path d="M1175.0,160.0 Q1190.5,102.5 1187.5,105.1 Q1178.4,100.4 1175.0,160.0 Z" fill="#0B0620"/><path d="M1175.0,160.0 Q1212.9,108.6 1231.6,124.6 Q1203.4,100.7 1175.0,160.0 Z" fill="#0B0620"/><path d="M1175.0,160.0 Q1232.6,122.9 1272.9,158.4 Q1227.3,111.7 1175.0,160.0 Z" fill="#0B0620"/><path d="M1175.0,160.0 Q1227.8,148.8 1271.0,196.0 Q1227.8,136.5 1175.0,160.0 Z" fill="#0B0620"/><path d="M1175.0,160.0 Q1132.7,146.0 1103.6,222.0 Q1136.9,157.6 1175.0,160.0 Z" fill="#0B0620"/><path d="M1175.0,160.0 Q1209.2,165.6 1243.9,228.1 Q1214.4,154.5 1175.0,160.0 Z" fill="#0B0620"/><circle cx="1175" cy="164.8" r="4.800000000000001" fill="#0B0620"/>
+  <rect y="290" width="1200" height="2" fill="#FFB054" opacity=".6"/>
+
+  <!-- HUD: wanted level -->
+  <g transform="translate(1030 26)">
+    <polygon points="0.0,1.0 2.9,8.0 10.5,8.6 4.7,13.5 6.5,20.9 0.0,16.9 -6.5,20.9 -4.7,13.5 -10.5,8.6 -2.9,8.0" fill="none" stroke="#FFFFFF" stroke-width="2" opacity=".9"/><polygon points="30.0,1.0 32.9,8.0 40.5,8.6 34.7,13.5 36.5,20.9 30.0,16.9 23.5,20.9 25.3,13.5 19.5,8.6 27.1,8.0" fill="none" stroke="#FFFFFF" stroke-width="2" opacity=".9"/><polygon points="60.0,1.0 62.9,8.0 70.5,8.6 64.7,13.5 66.5,20.9 60.0,16.9 53.5,20.9 55.3,13.5 49.5,8.6 57.1,8.0" fill="none" stroke="#FFFFFF" stroke-width="2" opacity=".9"/><polygon points="90.0,1.0 92.9,8.0 100.5,8.6 94.7,13.5 96.5,20.9 90.0,16.9 83.5,20.9 85.3,13.5 79.5,8.6 87.1,8.0" fill="none" stroke="#FFFFFF" stroke-width="2" opacity=".9"/><polygon points="120.0,1.0 122.9,8.0 130.5,8.6 124.7,13.5 126.5,20.9 120.0,16.9 113.5,20.9 115.3,13.5 109.5,8.6 117.1,8.0" fill="none" stroke="#FFFFFF" stroke-width="2" opacity=".9"/>
+    <g><polygon points="0.0,1.0 2.9,8.0 10.5,8.6 4.7,13.5 6.5,20.9 0.0,16.9 -6.5,20.9 -4.7,13.5 -10.5,8.6 -2.9,8.0" fill="#FFFFFF"/><animate attributeName="opacity" values="1;0.15;1" dur="1.2s" begin="0.0s" repeatCount="indefinite"/></g><g><polygon points="30.0,1.0 32.9,8.0 40.5,8.6 34.7,13.5 36.5,20.9 30.0,16.9 23.5,20.9 25.3,13.5 19.5,8.6 27.1,8.0" fill="#FFFFFF"/><animate attributeName="opacity" values="1;0.15;1" dur="1.2s" begin="0.12s" repeatCount="indefinite"/></g><g><polygon points="60.0,1.0 62.9,8.0 70.5,8.6 64.7,13.5 66.5,20.9 60.0,16.9 53.5,20.9 55.3,13.5 49.5,8.6 57.1,8.0" fill="#FFFFFF"/><animate attributeName="opacity" values="1;0.15;1" dur="1.2s" begin="0.24s" repeatCount="indefinite"/></g>
+  </g>
+
+  <!-- Title block -->
+  <g transform="translate(60 0) skewX(-8)">
+    <text x="0" y="120" font-family="Impact, Haettenschweiler, 'Arial Narrow Bold', 'Arial Black', sans-serif" font-size="78" font-weight="900" fill="#0B0620" opacity=".55" transform="translate(5 5)">MARK MATTHEW</text>
+    <text x="0" y="120" font-family="Impact, Haettenschweiler, 'Arial Narrow Bold', 'Arial Black', sans-serif" font-size="78" font-weight="900" fill="#FFFFFF">MARK MATTHEW</text>
+    <text x="0" y="205" font-family="Impact, Haettenschweiler, 'Arial Narrow Bold', 'Arial Black', sans-serif" font-size="96" font-weight="900" fill="#0B0620" opacity=".55" transform="translate(5 5)">VERGARA</text>
+    <text x="0" y="205" font-family="Impact, Haettenschweiler, 'Arial Narrow Bold', 'Arial Black', sans-serif" font-size="96" font-weight="900" fill="#FFFFFF">VERGARA</text>
+    <rect x="2" y="226" width="300" height="34" fill="#FF3C78"/>
+    <text x="16" y="250" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="800" letter-spacing="3" fill="#FFFFFF">SOFTWARE DEVELOPER</text>
+  </g>
+
+  <!-- Location tag, like an area-name popup -->
+  <g transform="translate(60 330)">
+    <text x="0" y="0" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="700" letter-spacing="5" fill="#FFE29A">LUZON · PHILIPPINES</text>
+  </g>
+  </g>
+</svg>

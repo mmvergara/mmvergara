@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="220" viewBox="0 0 1200 220">
+  <clipPath id="ff"><rect width="1200" height="220" rx="18"/></clipPath>
+  <g clip-path="url(#ff)">
+  
+  <defs>
+    <linearGradient id="fsky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#140F4A"/><stop offset=".35" stop-color="#4A1670"/>
+      <stop offset=".65" stop-color="#C2185B"/><stop offset=".85" stop-color="#FF3C78"/>
+      <stop offset="1" stop-color="#FF8A3D"/>
+    </linearGradient>
+    <linearGradient id="fsea" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#3A1060"/><stop offset="1" stop-color="#0B0620"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="175" fill="url(#fsky)"/>
+  <rect y="175" width="1200" height="45" fill="url(#fsea)"/>
+  
+  <defs>
+    <linearGradient id="fsun" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFE29A"/><stop offset=".45" stop-color="#FFB054"/>
+      <stop offset="1" stop-color="#FF3C78"/>
+    </linearGradient>
+    <mask id="fsunmask"><rect x="0" y="0" width="2000" height="175" fill="white"/><rect x="505" y="189" width="190" height="4.6" fill="black"/><rect x="505" y="203" width="190" height="6.2" fill="black"/><rect x="505" y="217" width="190" height="7.8" fill="black"/><rect x="505" y="231" width="190" height="9.4" fill="black"/><rect x="505" y="245" width="190" height="11.0" fill="black"/><rect x="505" y="259" width="190" height="12.6" fill="black"/><rect x="505" y="273" width="190" height="14.2" fill="black"/><rect x="505" y="287" width="190" height="15.8" fill="black"/><rect x="505" y="301" width="190" height="17.4" fill="black"/><rect x="505" y="315" width="190" height="19.0" fill="black"/><rect x="505" y="329" width="190" height="20.6" fill="black"/></mask>
+    <radialGradient id="fglow"><stop offset="0" stop-color="#FF8A3D" stop-opacity=".55"/>
+      <stop offset="1" stop-color="#FF3C78" stop-opacity="0"/></radialGradient>
+  </defs>
+  <circle cx="600" cy="175" r="180.5" fill="url(#fglow)">
+    <animate attributeName="r" values="171.0;194.74999999999997;171.0" dur="6s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="600" cy="175" r="95" fill="url(#fsun)" mask="url(#fsunmask)"/>
+  <rect x="490.0" y="183.0" width="220" height="3" rx="1.5" fill="#FF8A3D" opacity="0.70"/><rect x="501.0" y="188.0" width="198" height="3" rx="1.5" fill="#FF8A3D" opacity="0.62"/><rect x="512.0" y="193.0" width="176" height="3" rx="1.5" fill="#FF8A3D" opacity="0.54"/><rect x="523.0" y="198.0" width="154" height="3" rx="1.5" fill="#FF8A3D" opacity="0.46"/><rect x="534.0" y="203.0" width="132" height="3" rx="1.5" fill="#FF8A3D" opacity="0.38"/><rect x="545.0" y="208.0" width="110" height="3" rx="1.5" fill="#FF8A3D" opacity="0.30"/><rect x="556.0" y="213.0" width="88" height="3" rx="1.5" fill="#FF8A3D" opacity="0.22"/>
+  <path d="M73.25,205 Q81.275,117.0 107.0,45 L113.0,45 Q90.725,117.0 86.75,205 Z" fill="#0B0620"/><path d="M110.0,45.0 Q62.7,9.5 21.4,59.4 Q60.7,20.9 110.0,45.0 Z" fill="#0B0620"/><path d="M110.0,45.0 Q69.1,-12.4 27.1,28.2 Q62.5,-3.0 110.0,45.0 Z" fill="#0B0620"/><path d="M110.0,45.0 Q99.2,-16.5 76.7,-0.1 Q88.7,-11.6 110.0,45.0 Z" fill="#0B0620"/><path d="M110.0,45.0 Q124.6,-8.9 121.7,-6.5 Q113.2,-10.9 110.0,45.0 Z" fill="#0B0620"/><path d="M110.0,45.0 Q145.5,-3.2 163.0,11.8 Q136.6,-10.6 110.0,45.0 Z" fill="#0B0620"/><path d="M110.0,45.0 Q164.0,10.2 201.8,43.5 Q159.1,-0.3 110.0,45.0 Z" fill="#0B0620"/><path d="M110.0,45.0 Q159.5,34.5 200.0,78.8 Q159.5,22.9 110.0,45.0 Z" fill="#0B0620"/><path d="M110.0,45.0 Q70.4,31.9 43.0,103.1 Q74.3,42.8 110.0,45.0 Z" fill="#0B0620"/><path d="M110.0,45.0 Q142.0,50.3 174.6,108.9 Q146.9,39.8 110.0,45.0 Z" fill="#0B0620"/><circle cx="110" cy="49.5" r="4.5" fill="#0B0620"/>
+  <path d="M1112.8,205 Q1107.96,111.49999999999999 1081.8,35 L1088.2,35 Q1118.04,111.49999999999999 1127.2,205 Z" fill="#0B0620"/><path d="M1085.0,35.0 Q1034.5,-2.8 990.5,50.3 Q1032.4,9.3 1085.0,35.0 Z" fill="#0B0620"/><path d="M1085.0,35.0 Q1041.4,-26.3 996.5,17.1 Q1034.3,-16.2 1085.0,35.0 Z" fill="#0B0620"/><path d="M1085.0,35.0 Q1073.5,-30.6 1049.5,-13.1 Q1062.3,-25.4 1085.0,35.0 Z" fill="#0B0620"/><path d="M1085.0,35.0 Q1100.5,-22.5 1097.5,-19.9 Q1088.4,-24.6 1085.0,35.0 Z" fill="#0B0620"/><path d="M1085.0,35.0 Q1122.9,-16.4 1141.6,-0.4 Q1113.4,-24.3 1085.0,35.0 Z" fill="#0B0620"/><path d="M1085.0,35.0 Q1142.6,-2.1 1182.9,33.4 Q1137.3,-13.3 1085.0,35.0 Z" fill="#0B0620"/><path d="M1085.0,35.0 Q1137.8,23.8 1181.0,71.0 Q1137.8,11.5 1085.0,35.0 Z" fill="#0B0620"/><path d="M1085.0,35.0 Q1042.7,21.0 1013.6,97.0 Q1046.9,32.6 1085.0,35.0 Z" fill="#0B0620"/><path d="M1085.0,35.0 Q1119.2,40.6 1153.9,103.1 Q1124.4,29.5 1085.0,35.0 Z" fill="#0B0620"/><circle cx="1085" cy="39.8" r="4.800000000000001" fill="#0B0620"/>
+  <rect y="175" width="1200" height="2" fill="#FFB054" opacity=".6"/>
+  <g transform="translate(600 0)">
+    <text x="0" y="88" text-anchor="middle" font-family="Impact, Haettenschweiler, 'Arial Narrow Bold', 'Arial Black', sans-serif" font-size="64" font-weight="900" fill="#0B0620" opacity=".55" transform="translate(4 4) skewX(-8)">MISSION PASSED</text>
+    <text x="0" y="88" text-anchor="middle" font-family="Impact, Haettenschweiler, 'Arial Narrow Bold', 'Arial Black', sans-serif" font-size="64" font-weight="900" fill="#FFE29A" transform="skewX(-8)">MISSION PASSED</text>
+    <text x="0" y="124" text-anchor="middle" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" font-weight="700" letter-spacing="4" fill="#FFFFFF">THANKS FOR STOPPING BY</text>
+  </g>
+  </g>
+</svg>
