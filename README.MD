@@ -21,21 +21,6 @@
 - 📦 I enjoy building **developer tools and starter templates** that save people setup time
 - 💬 Ask me about **Supabase, TypeScript, Flutter/Dart, auth flows, and Discord bots**
 
-## 🎒 Loadout
-
-<p>
-<img src="https://img.shields.io/badge/TypeScript-0B0620?style=for-the-badge&logo=typescript&logoColor=3178C6" alt="TypeScript" />
-<img src="https://img.shields.io/badge/React-0B0620?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
-<img src="https://img.shields.io/badge/Next.js-0B0620?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js" />
-<img src="https://img.shields.io/badge/Vue-0B0620?style=for-the-badge&logo=vuedotjs&logoColor=4FC08D" alt="Vue" />
-<img src="https://img.shields.io/badge/Flutter-0B0620?style=for-the-badge&logo=flutter&logoColor=02569B" alt="Flutter" />
-<img src="https://img.shields.io/badge/Dart-0B0620?style=for-the-badge&logo=dart&logoColor=0175C2" alt="Dart" />
-<img src="https://img.shields.io/badge/Go-0B0620?style=for-the-badge&logo=go&logoColor=00ADD8" alt="Go" />
-<img src="https://img.shields.io/badge/Supabase-0B0620?style=for-the-badge&logo=supabase&logoColor=3ECF8E" alt="Supabase" />
-<img src="https://img.shields.io/badge/PostgreSQL-0B0620?style=for-the-badge&logo=postgresql&logoColor=4169E1" alt="PostgreSQL" />
-<img src="https://img.shields.io/badge/Firebase-0B0620?style=for-the-badge&logo=firebase&logoColor=FFCA28" alt="Firebase" />
-</p>
-
 ## 🎯 Missions
 
 <table>
@@ -120,7 +105,7 @@
 
 <div align="center">
 
-★ ★ ★ ★ ★
+★ ★ ★ ★ ★ ★
 
 <sub>If any of my projects helped you, consider giving it a star. Every one raises my wanted level.</sub>
 
