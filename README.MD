@@ -102,3 +102,7 @@
 </div>
 
 <img width="100%" src="./assets/footer-neon.svg" alt="Thanks for stopping by (neon sunset)" />
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=mmvergara&style=flat-square&color=2F294B&label=visitors" alt="Profile views" />
+</p>
