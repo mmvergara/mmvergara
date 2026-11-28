@@ -1,4 +1,6 @@
-<img width="100%" src="./assets/hero-neon.svg" alt="Mark Matthew Vergara, software developer from Luzon, PH (neon sunset)" />
+<img width="100%" src="./assets/hero.svg" alt="Mark Matthew Vergara, software developer from Luzon, PH" />
+<!-- 
+<img width="100%" src="./assets/hero-neon.svg" alt="Mark Matthew Vergara, software developer from Luzon, PH (neon sunset)" /> -->
 
 <div align="center">
 
