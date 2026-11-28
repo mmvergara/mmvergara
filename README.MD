@@ -1,88 +1,32 @@
-<img width="100%" src="./assets/hero.svg" alt="Mark Matthew Vergara, Software Developer, in a Vice City sunset" />
+<img width="100%" src="./assets/hero.svg" alt="Mark Matthew Vergara, software developer from Luzon, PH" />
 
-<div align="center">
-
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=FF3C78&center=true&vCenter=true&width=600&lines=Welcome+to+the+city+%F0%9F%8C%B4;Building+developer+tools;Open+source+maintainer;Supabase+%C2%B7+TypeScript+%C2%B7+Flutter+%C2%B7+Go" alt="Typing SVG" />
-</a>
+<img width="100%" src="./assets/hero-neon.svg" alt="Mark Matthew Vergara, software developer from Luzon, PH (neon sunset)" />
 
 <p>
-  <a href="https://markvergara.dev/"><img src="https://img.shields.io/badge/Website-markvergara.dev-FF3C78?style=for-the-badge&logo=vercel&logoColor=white" alt="Website" /></a>
-  <a href="mailto:mark.jesusmanabat@gmail.com"><img src="https://img.shields.io/badge/Email-Contact%20Me-FF8A3D?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <img src="https://komarev.com/ghpvc/?username=mmvergara&style=for-the-badge&color=1B1464&label=Profile+Views" alt="Profile views" />
+  <a href="https://markvergara.dev/"><img height="40" src="./assets/btn-website.svg" alt="markvergara.dev" /></a>
+  <a href="mailto:mark.jesusmanabat@gmail.com"><img height="40" src="./assets/btn-email.svg" alt="Email me" /></a>
+  <a href="https://github.com/mmvergara?tab=repositories"><img height="40" src="./assets/btn-repos.svg" alt="All repositories" /></a>
 </p>
 
-</div>
+<img width="100%" src="./assets/intro.svg" alt="Luzon, Philippines. Full-stack developer building for web and mobile. I make developer tools and starter templates that save people setup time. Ask me about Supabase, TypeScript, Flutter, auth flows and Discord bots." />
 
-## 📍 Player Profile
+<a href="https://github.com/mmvergara?tab=repositories"><img width="100%" src="./assets/h-projects.svg" alt="Featured Projects" /></a>
 
-- 🌍 Based in **Luzon, Philippines** 🇵🇭
-- 🛠️ Full-stack developer focused on **web & mobile** — React, Next.js, Vue, Flutter, Go
-- 📦 I enjoy building **developer tools and starter templates** that save people setup time
-- 💬 Ask me about **Supabase, TypeScript, Flutter/Dart, auth flows, and Discord bots**
-
-## 🎯 Missions
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <sub><b>MISSION 01</b></sub>
-      <h3><a href="https://github.com/mmvergara/supadart">Supadart</a></h3>
-      <a href="https://github.com/mmvergara/supadart/stargazers"><img src="https://img.shields.io/github/stars/mmvergara/supadart?style=flat-square&color=FF3C78&label=%E2%98%85" alt="Stars" /></a>
-      <p>Typesafe Supabase queries in Flutter — generates Dart classes straight from your Supabase schema. <a href="https://supadart.vercel.app">Docs ↗</a></p>
-      <img src="https://img.shields.io/badge/-Dart-0175C2?style=flat-square&logo=dart&logoColor=white" alt="Dart" />
-      <img src="https://img.shields.io/badge/-Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white" alt="Supabase" />
-    </td>
-    <td width="50%" valign="top">
-      <sub><b>MISSION 02</b></sub>
-      <h3><a href="https://github.com/mmvergara/supaseeder">Supaseeder</a></h3>
-      <a href="https://github.com/mmvergara/supaseeder/stargazers"><img src="https://img.shields.io/github/stars/mmvergara/supaseeder?style=flat-square&color=FF3C78&label=%E2%98%85" alt="Stars" /></a>
-      <p>Reads your Supabase schema and generates realistic seed data with AI. <a href="https://supaseeder.vercel.app">Demo ↗</a></p>
-      <img src="https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
-      <img src="https://img.shields.io/badge/-Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white" alt="Supabase" />
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <sub><b>MISSION 03</b></sub>
-      <h3><a href="https://github.com/mmvergara/react-supabase-auth-template">React Supabase Auth Template</a></h3>
-      <a href="https://github.com/mmvergara/react-supabase-auth-template/stargazers"><img src="https://img.shields.io/github/stars/mmvergara/react-supabase-auth-template?style=flat-square&color=FF3C78&label=%E2%98%85" alt="Stars" /></a>
-      <p>React + Supabase auth starter with protected routes. <a href="https://react-supabase-auth-template.vercel.app">Demo ↗</a></p>
-      <img src="https://img.shields.io/badge/-React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
-      <img src="https://img.shields.io/badge/-Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white" alt="Supabase" />
-    </td>
-    <td width="50%" valign="top">
-      <sub><b>MISSION 04</b></sub>
-      <h3><a href="https://github.com/mmvergara/react-firebase-auth-template">React Firebase Auth Template</a></h3>
-      <a href="https://github.com/mmvergara/react-firebase-auth-template/stargazers"><img src="https://img.shields.io/github/stars/mmvergara/react-firebase-auth-template?style=flat-square&color=FF3C78&label=%E2%98%85" alt="Stars" /></a>
-      <p>React + Firebase auth starter with protected routes. <a href="https://react-firebase-auth-templ-mmvergaras-projects.vercel.app/">Demo ↗</a></p>
-      <img src="https://img.shields.io/badge/-React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
-      <img src="https://img.shields.io/badge/-Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black" alt="Firebase" />
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <sub><b>MISSION 05</b></sub>
-      <h3><a href="https://github.com/mmvergara/nextjs-mongodb-prisma-auth-template">Next.js MongoDB Prisma Auth Template</a></h3>
-      <a href="https://github.com/mmvergara/nextjs-mongodb-prisma-auth-template/stargazers"><img src="https://img.shields.io/github/stars/mmvergara/nextjs-mongodb-prisma-auth-template?style=flat-square&color=FF3C78&label=%E2%98%85" alt="Stars" /></a>
-      <p>Next.js starter wired up with MongoDB, Prisma, and NextAuth. <a href="https://nextjs-mongodb-prisma-auth-template.vercel.app">Demo ↗</a></p>
-      <img src="https://img.shields.io/badge/-Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js" />
-      <img src="https://img.shields.io/badge/-Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white" alt="Prisma" />
-      <img src="https://img.shields.io/badge/-MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" alt="MongoDB" />
-    </td>
-    <td width="50%" valign="top">
-      <sub><b>MISSION 06</b></sub>
-      <h3><a href="https://github.com/mmvergara/nextjs-discord-bot-boilerplate">Next.js Discord Bot Boilerplate</a></h3>
-      <a href="https://github.com/mmvergara/nextjs-discord-bot-boilerplate/stargazers"><img src="https://img.shields.io/github/stars/mmvergara/nextjs-discord-bot-boilerplate?style=flat-square&color=FF3C78&label=%E2%98%85" alt="Stars" /></a>
-      <p>Build and manage Discord slash commands from a Next.js app. <a href="https://mmv-nextjs-discord-bot-boilerplate.vercel.app/">Demo ↗</a></p>
-      <img src="https://img.shields.io/badge/-Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js" />
-      <img src="https://img.shields.io/badge/-Discord-5865F2?style=flat-square&logo=discord&logoColor=white" alt="Discord" />
-    </td>
-  </tr>
-</table>
+<p>
+  <a href="https://github.com/mmvergara/supadart"><img width="49%" src="./assets/card-supadart.svg" alt="Supadart: typesafe Supabase queries in Flutter" /></a>
+  <a href="https://github.com/mmvergara/supaseeder"><img width="49%" src="./assets/card-supaseeder.svg" alt="Supaseeder: AI seed data from your Supabase schema" /></a>
+</p>
+<p>
+  <a href="https://github.com/mmvergara/react-supabase-auth-template"><img width="49%" src="./assets/card-react-supabase-auth-template.svg" alt="React Supabase Auth Template" /></a>
+  <a href="https://github.com/mmvergara/react-firebase-auth-template"><img width="49%" src="./assets/card-react-firebase-auth-template.svg" alt="React Firebase Auth Template" /></a>
+</p>
+<p>
+  <a href="https://github.com/mmvergara/nextjs-mongodb-prisma-auth-template"><img width="49%" src="./assets/card-nextjs-mongodb-prisma-auth-template.svg" alt="Next.js MongoDB Prisma Auth Template" /></a>
+  <a href="https://github.com/mmvergara/nextjs-discord-bot-boilerplate"><img width="49%" src="./assets/card-nextjs-discord-bot-boilerplate.svg" alt="Next.js Discord Bot Boilerplate" /></a>
+</p>
 
 <details>
-<summary><b>🗺️ Side missions: more starter templates</b></summary>
+<summary><b>More starter templates</b></summary>
 <br>
 
 - [React Supabase shadcn Auth Template](https://github.com/mmvergara/react-supabase-shadcn-auth-template): React + Supabase + shadcn/ui
@@ -94,21 +38,17 @@
 
 </details>
 
-## 📊 Player Stats
+<img width="100%" src="./assets/h-stats.svg" alt="Stats" />
 
-<div align="center">
+<p>
+  <img height="165" src="https://github-stats-alpha.vercel.app/api?username=mmvergara&cc=1E1E38&tc=FFFEC8&ic=F5B1CA&bc=2F294B" alt="GitHub stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs?username=mmvergara&layout=compact&bg_color=1E1E38&title_color=F5B1CA&text_color=FFFEC8&border_color=2F294B&langs_count=6" alt="Top languages" />
+</p>
 
-<img height="170" src="https://github-stats-alpha.vercel.app/api?username=mmvergara&cc=0d1117&tc=c9d1d9&ic=FF3C78&bc=C2185B" alt="GitHub stats" />
-<img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=mmvergara&theme=radical" alt="Top languages" />
+<img width="100%" src="./assets/footer.svg" alt="Thanks for stopping by. If a project helped you, star it." />
 
-</div>
+<img width="100%" src="./assets/footer-neon.svg" alt="Thanks for stopping by (neon sunset)" />
 
-<div align="center">
-
-★ ★ ★ ★ ★ ★
-
-<sub>If any of my projects helped you, consider giving it a star. Every one raises my wanted level.</sub>
-
-</div>
-
-<img width="100%" src="./assets/footer.svg" alt="Mission passed. Thanks for stopping by." />
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=mmvergara&style=flat-square&color=2F294B&label=visitors" alt="Profile views" />
+</p>
