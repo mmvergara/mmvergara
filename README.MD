@@ -1,5 +1,3 @@
-<img width="100%" src="./assets/hero.svg" alt="Mark Matthew Vergara, software developer from Luzon, PH" />
-
 <img width="100%" src="./assets/hero-neon.svg" alt="Mark Matthew Vergara, software developer from Luzon, PH (neon sunset)" />
 
 <div align="center">
@@ -11,7 +9,6 @@
 <p>
   <a href="https://markvergara.dev/"><img src="https://img.shields.io/badge/Website-markvergara.dev-FF3C78?style=for-the-badge&logo=vercel&logoColor=white" alt="Website" /></a>
   <a href="mailto:mark.jesusmanabat@gmail.com"><img src="https://img.shields.io/badge/Email-Contact%20Me-FF8A3D?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <img src="https://komarev.com/ghpvc/?username=mmvergara&style=for-the-badge&color=1B1464&label=Profile+Views" alt="Profile views" />
 </p>
 
 </div>
@@ -105,14 +102,8 @@
 
 </div>
 
-<div align="center">
-
-★ ★ ★ ★ ★ ★
-
-<sub>If any of my projects helped you, consider giving it a star. Every one raises my wanted level.</sub>
-
-</div>
-
-<img width="100%" src="./assets/footer.svg" alt="Thanks for stopping by. If a project helped you, star it." />
-
 <img width="100%" src="./assets/footer-neon.svg" alt="Thanks for stopping by (neon sunset)" />
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=mmvergara&style=flat-square&color=2F294B&label=visitors" alt="Profile views" />
+</p>
