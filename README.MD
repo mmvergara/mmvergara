@@ -50,29 +50,30 @@
     </td>
     <td width="50%" valign="top">
       <sub><b>MISSION 03</b></sub>
-      <h3><a href="https://github.com/mmvergara/supaseeder">Supaseeder</a></h3>
-      <a href="https://github.com/mmvergara/supaseeder/stargazers"><img src="https://img.shields.io/github/stars/mmvergara/supaseeder?style=flat-square&color=FF3C78&label=%E2%98%85" alt="Stars" /></a>
-      <p>Reads your Supabase schema and generates realistic seed data with AI. <a href="https://supaseeder.vercel.app">Demo ↗</a></p>
-      <img src="https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
-      <img src="https://img.shields.io/badge/-Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white" alt="Supabase" />
+      <h3><a href="https://github.com/mmvergara/nextjs-discord-bot-boilerplate">Next.js Discord Bot Boilerplate</a></h3>
+      <a href="https://github.com/mmvergara/nextjs-discord-bot-boilerplate/stargazers"><img src="https://img.shields.io/github/stars/mmvergara/nextjs-discord-bot-boilerplate?style=flat-square&color=FF3C78&label=%E2%98%85" alt="Stars" /></a>
+      <p>Build and manage Discord slash commands from a Next.js app. <a href="https://mmv-nextjs-discord-bot-boilerplate.vercel.app/">Demo ↗</a></p>
+      <img src="https://img.shields.io/badge/-Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js" />
+      <img src="https://img.shields.io/badge/-Discord-5865F2?style=flat-square&logo=discord&logoColor=white" alt="Discord" />
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <sub><b>MISSION 04</b></sub>
-      <h3><a href="https://github.com/mmvergara/discord-ready-clip-desktop">Discord Ready Clip</a></h3>
-      <a href="https://github.com/mmvergara/discord-ready-clip-desktop/stargazers"><img src="https://img.shields.io/github/stars/mmvergara/discord-ready-clip-desktop?style=flat-square&color=FF3C78&label=%E2%98%85" alt="Stars" /></a>
-      <p>Desktop app (Windows/Linux) to trim, crop and compress gameplay clips under Discord&#39;s upload limit, with GPU encoding via native ffmpeg.</p>
-      <img src="https://img.shields.io/badge/-Rust-000000?style=flat-square&logo=rust&logoColor=white" alt="Rust" />
-      <img src="https://img.shields.io/badge/-Tauri-24C8DB?style=flat-square&logo=tauri&logoColor=white" alt="Tauri" />
+      <h3><a href="https://github.com/mmvergara/nextjs-mongodb-prisma-auth-template">Next.js MongoDB Prisma Auth Template</a></h3>
+      <a href="https://github.com/mmvergara/nextjs-mongodb-prisma-auth-template/stargazers"><img src="https://img.shields.io/github/stars/mmvergara/nextjs-mongodb-prisma-auth-template?style=flat-square&color=FF3C78&label=%E2%98%85" alt="Stars" /></a>
+      <p>Next.js starter wired up with MongoDB, Prisma, and NextAuth. <a href="https://nextjs-mongodb-prisma-auth-template.vercel.app">Demo ↗</a></p>
+      <img src="https://img.shields.io/badge/-Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js" />
+      <img src="https://img.shields.io/badge/-Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white" alt="Prisma" />
+      <img src="https://img.shields.io/badge/-MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" alt="MongoDB" />
     </td>
     <td width="50%" valign="top">
       <sub><b>MISSION 05</b></sub>
-      <h3><a href="https://github.com/mmvergara/gosss">GOSSS</a></h3>
-      <a href="https://github.com/mmvergara/gosss/stargazers"><img src="https://img.shields.io/github/stars/mmvergara/gosss?style=flat-square&color=FF3C78&label=%E2%98%85" alt="Stars" /></a>
-      <p>A minimal S3-like object storage server in Go with a TypeScript SDK, built for local development and testing.</p>
-      <img src="https://img.shields.io/badge/-Go-00ADD8?style=flat-square&logo=go&logoColor=white" alt="Go" />
-      <img src="https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
+      <h3><a href="https://github.com/mmvergara/discord-ready-clip-desktop">Discord Ready Clip</a></h3>
+      <a href="https://github.com/mmvergara/discord-ready-clip-desktop/releases/latest"><img src="https://img.shields.io/badge/Desktop_app-Windows_%7C_Linux-FF3C78?style=flat-square" alt="Desktop app for Windows and Linux" /></a>
+      <p>Trim, crop and compress gameplay clips under Discord&#39;s upload limit, with GPU encoding via native ffmpeg. <a href="https://github.com/mmvergara/discord-ready-clip-desktop/releases/latest">Download ↗</a></p>
+      <img src="https://img.shields.io/badge/-Rust-000000?style=flat-square&logo=rust&logoColor=white" alt="Rust" />
+      <img src="https://img.shields.io/badge/-Tauri-24C8DB?style=flat-square&logo=tauri&logoColor=white" alt="Tauri" />
     </td>
   </tr>
 </table>
@@ -82,8 +83,8 @@
 <br>
 
 - [React Firebase Auth Template](https://github.com/mmvergara/react-firebase-auth-template): React + Firebase with protected routes
-- [Next.js MongoDB Prisma Auth Template](https://github.com/mmvergara/nextjs-mongodb-prisma-auth-template): Next.js + MongoDB + Prisma + NextAuth
-- [Next.js Discord Bot Boilerplate](https://github.com/mmvergara/nextjs-discord-bot-boilerplate): build and manage Discord slash commands from Next.js
+- [Supaseeder](https://github.com/mmvergara/supaseeder): AI-generated seed data from your Supabase schema
+- [GOSSS](https://github.com/mmvergara/gosss): a minimal S3-like storage server in Go with a TypeScript SDK
 - [React Supabase shadcn Auth Template](https://github.com/mmvergara/react-supabase-shadcn-auth-template): React + Supabase + shadcn/ui
 - [Vue Supabase Auth Starter](https://github.com/mmvergara/vue-supabase-auth-starter-template): Vue + Supabase with protected routes
 - [Next.js shadcn Supabase Auth Starter](https://github.com/mmvergara/nextjs-shadcn-supabase-auth-starter): Next.js SSR auth with Supabase
