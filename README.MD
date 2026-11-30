@@ -2,6 +2,22 @@
 <!-- 
 <img width="100%" src="./assets/hero-neon.svg" alt="Mark Matthew Vergara, software developer from Luzon, PH (neon sunset)" /> -->
 
+<div align="center">
+
+<p>
+  <a href="https://markvergara.dev/"><img src="https://img.shields.io/badge/Website-markvergara.dev-FF3C78?style=for-the-badge&logo=vercel&logoColor=white" alt="Website" /></a>
+  <a href="mailto:mark.jesusmanabat@gmail.com"><img src="https://img.shields.io/badge/Email-Contact%20Me-FF8A3D?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+</p>
+
+</div>
+
+## 📍 Player Profile
+
+- 🌍 Based in **Luzon, Philippines** 🇵🇭
+- 🛠️ **Full-stack developer** across all platforms: React, Next.js, Vue, Flutter, Go, Rust
+- 📦 Creator of **[Supadart](https://pub.dev/packages/supadart)**, a Dart code generator used by Flutter + Supabase devs (1.9k+ downloads/month)
+- 🤝 **Open to full-stack / mobile roles** (remote). Reach me at the email above.
+
 ## 🎯 Missions
 
 <table>
@@ -24,7 +40,7 @@
       <sub><b>MISSION 02</b></sub>
       <h3><a href="https://github.com/mmvergara/react-supabase-auth-template">React Supabase Auth Template</a></h3>
       <a href="https://github.com/mmvergara/react-supabase-auth-template/stargazers"><img src="https://img.shields.io/github/stars/mmvergara/react-supabase-auth-template?style=flat-square&color=FF3C78&label=%E2%98%85" alt="Stars" /></a>
-      <p>React + Supabase auth starter with protected routes. My most-forked repo (19 forks). <a href="https://react-supabase-auth-template.vercel.app">Demo ↗</a></p>
+      <p>React + Supabase auth starter with protected routes. <a href="https://react-supabase-auth-template.vercel.app">Demo ↗</a></p>
       <img src="https://img.shields.io/badge/-React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
       <img src="https://img.shields.io/badge/-Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white" alt="Supabase" />
     </td>
