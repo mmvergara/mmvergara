@@ -2,26 +2,6 @@
 <!-- 
 <img width="100%" src="./assets/hero-neon.svg" alt="Mark Matthew Vergara, software developer from Luzon, PH (neon sunset)" /> -->
 
-<div align="center">
-
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=FF3C78&center=true&vCenter=true&width=600&lines=Welcome+to+the+city+%F0%9F%8C%B4;Full-stack+developer;Creator+of+Supadart+%C2%B7+1.9k%2B+monthly+downloads;Supabase+%C2%B7+TypeScript+%C2%B7+Flutter+%C2%B7+Go" alt="Typing SVG" />
-</a>
-
-<p>
-  <a href="https://markvergara.dev/"><img src="https://img.shields.io/badge/Website-markvergara.dev-FF3C78?style=for-the-badge&logo=vercel&logoColor=white" alt="Website" /></a>
-  <a href="mailto:mark.jesusmanabat@gmail.com"><img src="https://img.shields.io/badge/Email-Contact%20Me-FF8A3D?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-</p>
-
-</div>
-
-## 📍 Player Profile
-
-- 🌍 Based in **Luzon, Philippines** 🇵🇭
-- 🛠️ **Full-stack developer** across all platforms: React, Next.js, Vue, Flutter, Go, Rust
-- 📦 Creator of **[Supadart](https://pub.dev/packages/supadart)**, a Dart code generator used by Flutter + Supabase devs (1.9k+ downloads/month)
-- 🤝 **Open to full-stack / mobile roles** (remote). Reach me at the email above.
-
 ## 🎯 Missions
 
 <table>
@@ -69,11 +49,30 @@
     </td>
     <td width="50%" valign="top">
       <sub><b>MISSION 05</b></sub>
+      <h3><a href="https://github.com/mmvergara/react-firebase-auth-template">React Firebase Auth Template</a></h3>
+      <a href="https://github.com/mmvergara/react-firebase-auth-template/stargazers"><img src="https://img.shields.io/github/stars/mmvergara/react-firebase-auth-template?style=flat-square&color=FF3C78&label=%E2%98%85" alt="Stars" /></a>
+      <p>React 19 + Firebase auth starter with sign-up, sign-in and protected routes on React Router 8. <a href="https://react-firebase-auth-template.vercel.app">Demo ↗</a></p>
+      <img src="https://img.shields.io/badge/-React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
+      <img src="https://img.shields.io/badge/-Firebase-DD2C00?style=flat-square&logo=firebase&logoColor=white" alt="Firebase" />
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <sub><b>MISSION 06</b></sub>
       <h3><a href="https://github.com/mmvergara/discord-ready-clip-desktop">Discord Ready Clip</a></h3>
       <a href="https://github.com/mmvergara/discord-ready-clip-desktop/releases/latest"><img src="https://img.shields.io/badge/Desktop_app-Windows_%7C_Linux-FF3C78?style=flat-square" alt="Desktop app for Windows and Linux" /></a>
       <p>Trim, crop and compress gameplay clips under Discord&#39;s upload limit, with GPU encoding via native ffmpeg. <a href="https://github.com/mmvergara/discord-ready-clip-desktop/releases/latest">Download ↗</a></p>
       <img src="https://img.shields.io/badge/-Rust-000000?style=flat-square&logo=rust&logoColor=white" alt="Rust" />
       <img src="https://img.shields.io/badge/-Tauri-24C8DB?style=flat-square&logo=tauri&logoColor=white" alt="Tauri" />
+    </td>
+    <td width="50%" valign="top">
+      <sub><b>MISSION 07</b></sub>
+      <h3><a href="https://github.com/mmvergara/easy-vial">Easy Vial</a></h3>
+      <a href="https://github.com/mmvergara/easy-vial/releases/latest"><img src="https://img.shields.io/badge/Desktop_app-Linux-FF3C78?style=flat-square" alt="Desktop app for Linux" /></a>
+      <p>Map each key of a Vial/QMK macro pad to a bash script on Linux. Draws your pad and runs scripts from a background daemon. <a href="https://github.com/mmvergara/easy-vial/releases/latest">Download ↗</a></p>
+      <img src="https://img.shields.io/badge/-Rust-000000?style=flat-square&logo=rust&logoColor=white" alt="Rust" />
+      <img src="https://img.shields.io/badge/-Tauri-24C8DB?style=flat-square&logo=tauri&logoColor=white" alt="Tauri" />
+      <img src="https://img.shields.io/badge/-React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
     </td>
   </tr>
 </table>
@@ -82,7 +81,6 @@
 <summary><b>🗺️ Side missions: starter templates & more</b></summary>
 <br>
 
-- [React Firebase Auth Template](https://github.com/mmvergara/react-firebase-auth-template): React + Firebase with protected routes
 - [Supaseeder](https://github.com/mmvergara/supaseeder): AI-generated seed data from your Supabase schema
 - [GOSSS](https://github.com/mmvergara/gosss): a minimal S3-like storage server in Go with a TypeScript SDK
 - [React Supabase shadcn Auth Template](https://github.com/mmvergara/react-supabase-shadcn-auth-template): React + Supabase + shadcn/ui
